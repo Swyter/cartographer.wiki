@@ -32,7 +32,31 @@ cartographer.conf =
 }
 ```
 
+The important key here is pointing `msysparties` to your own `module_parties.py`.
 
+Where do I specify my actual module folder, and the `map.txt`  or `parties.txt`  files? You say. Well, the main difference between *Thorgrim's Map Editor* and this is that *cartographer* is meant to work directly with the *module system*, that is, the source `*.py` files, instead of the compiled `*.txt` files. And from the source files it can automatically figure out the rest.
+
+Once we've cleared up possible misunderstandings well proceed to navigate to our *module system* folder to later copy the path from the file browser. I'm my case `R:\Juegos\swconquest\modules\tld-svn\ModuleSystem` is where my `module_parties.py` is located.
+
+To configure it just change the default local example folder...
+
+```
+#!lua
+  --# use \\ or / for path separators but don't even thing about single backlashes like this one: \
+  msysparties = "res\\msys\\module_parties.py",
+
+```
+
+... into this, note the double backslashes ...
+
+```
+#!lua
+  --# use \\ or / for path separators but don't even thing about single backlashes like this one: \
+  msysparties = "R:\\Juegos\\swconquest\\modules\\tld-svn\\ModuleSystem\\module_parties.py",
+
+```
+
+... and we are done. If your `module_info.py` output folder points to the right place cartographer will figure out where the actual mod is stored, and will find out `map.txt`, will open it and after some processing will display it to you. Well done!
 
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
