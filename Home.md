@@ -125,7 +125,7 @@ If you switch to the *Materials* tab in the *Properties* panel (the one with the
 
 ![carto_wiki_blender_mat_select_assign.png](https://bitbucket.org/repo/oLe686/images/522024780-carto_wiki_blender_mat_select_assign.png)
 
-To assign materials first change the selection mode to faces by clicking in the ![carto_mini_face_select.png](https://bitbucket.org/repo/oLe686/images/814479676-carto_mini_face_select.png) icon. The choose the triangles which you want to change by selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*) tools. Now that the triangles are marked as selected click in a material of the list, in my case *deep_water*, to subsequently click on the *Assign* button. The coloring of those triangles should instantaneously change.
+To assign materials first change the selection mode to faces by clicking in the ![carto_mini_face_select.png](https://bitbucket.org/repo/oLe686/images/814479676-carto_mini_face_select.png) icon. Then choose the triangles which you want to change by [selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*) tools](http://wiki.blender.org/index.php/Doc:2.6/Manual/Modeling/Objects/Selecting). Now that the triangles are marked as selected click in a material of the list, in my case *deep_water*, to subsequently click on the *Assign* button. The coloring of those triangles should instantaneously change.
 
 ![carto_wiki_blender_sculpt_mode.png](https://bitbucket.org/repo/oLe686/images/1314410861-carto_wiki_blender_sculpt_mode.png)
 
@@ -133,7 +133,7 @@ To alter the orography of our map we can take advantage of the powerful mesh scu
 
 ![carto_wiki_blender_sculpting.png](https://bitbucket.org/repo/oLe686/images/190925125-carto_wiki_blender_sculpting.png)
 
-The is just a matter of choosing brush, radius and strength and start to sculpt. There's plenty of information around in the Internet if you want to learn more about this feature. The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
+The sculpting workflow is just a matter of choosing brush, radius and strength and start to sculpt. There's [plenty of information around in the Internet if you want to learn more about this feature](http://wiki.blender.org/index.php/Doc:2.6/Manual/Modeling/Meshes/Editing/Sculpt_Mode). The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
 
 ![carto_wiki_blender_export_obj.png](https://bitbucket.org/repo/oLe686/images/3456099494-carto_wiki_blender_export_obj.png)
 
@@ -157,7 +157,9 @@ After a second of waiting we should be viewing our cataclysmic results on the re
 
 ![carto_wiki_g_output_log.png](https://bitbucket.org/repo/oLe686/images/2390421601-carto_wiki_g_output_log.png)
 
-If we are satisfied with our work we can save the `map.txt` file by pressing *F5*, and we are ready to open the game. Don't forget that the progress is always displayed in the text window, so pay attention if you are unsure if worked. It's pretty verbose.
+If we are satisfied with our work we can overwrite the `map.txt` file by pressing *F5*. Don't forget that the progress is always displayed in the text window, so pay attention if you are unsure if worked. It's pretty verbose.
+
+Eager to see the final appearance in-game? Me too.
 
 ## Conclusion
 
