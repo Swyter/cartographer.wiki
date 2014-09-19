@@ -6,9 +6,11 @@ Welcome to the online manual for cartographer. It is mean to work as lean refere
 
 Get the [latest version of the tool at this page](./../downloads). Download the most recent zip and extract it wherever you want, it doesn't require any kind of installing or prerequisites.
 
+![carto_wiki_startup.png](https://bitbucket.org/repo/oLe686/images/2677256590-carto_wiki_startup.png)
+
 To start the software, double-click in `cartographer.cmd`, a command-line window will appear spitting the inner workings of the program, and from it the proper 3D editor window will spawn. The first time you start it without configuring it will use the example assets included in the package. To use it in your own mod you will have to point it to your own module system instead.
 
-
+![carto_wiki_a.png](https://bitbucket.org/repo/oLe686/images/4149295533-carto_wiki_a.png)
 
 ## Configuring the software
 
