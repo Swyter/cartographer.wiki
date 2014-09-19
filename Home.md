@@ -147,7 +147,7 @@ To alter the orography of our map we can take advantage of the powerful mesh scu
 
 ![carto_wiki_blender_sculpting.png](https://bitbucket.org/repo/oLe686/images/190925125-carto_wiki_blender_sculpting.png)
 
-The sculpting workflow is just a matter of choosing brush, radius and strength and start to sculpt. There's [plenty of information around in the Internet if you want to learn more about this feature][sculpting]. The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
+The sculpting workflow is just a matter of choosing brush, radius and strength and start to sculpt. There's [plenty of information around on the Internet if you want to learn more about this feature][sculpting]. The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
 
 [sculpting]: <http://wiki.blender.org/index.php/Doc%3A2.6/Manual/Modeling/Meshes/Editing/Sculpt_Mode>
 
