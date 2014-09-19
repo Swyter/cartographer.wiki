@@ -153,7 +153,7 @@ The sculpting workflow is just a matter of choosing brush, radius and strength a
 
 ![carto_wiki_blender_export_obj.png](https://bitbucket.org/repo/oLe686/images/3456099494-carto_wiki_blender_export_obj.png)
 
-Once you are done changing materials and sculpting, export it by going to *File > Export > Wavefront (.obj)*.
+Once you are done changing materials and sculpting, switch to *Object Mode*, ensuring you are only selecting the map mesh, and export it by going to *File > Export > Wavefront (.obj)*.
 
 ![carto_wiki_blender_export_obj_select_options.png](https://bitbucket.org/repo/oLe686/images/3462787278-carto_wiki_blender_export_obj_select_options.png)
 
