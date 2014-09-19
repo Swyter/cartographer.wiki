@@ -92,9 +92,11 @@ Once we've finished just press the *F9 key* and your changes will be saved down 
 
 It's convenient to use some kind of versioning system like *Git*, *Mercurial* or *Subversion* to revert in case something goes awry. Or at least having some kind of backup before saving with *cartographer*, just because.
 
-If you have made a mistake you can press the *F10 key* to reload the `module_parties.py`, losing your changes. It can also be used to edit the text file directly and refresh *cartographer* to quickly visualize the latest changes without having to close and restart.
+If you have made a mistake you can press the *F10 key* to reload the `module_parties.py`, losing your unsaved changes. It can also be used to edit the text file directly and refresh *cartographer* to quickly visualize the latest changes without having to close and restart.
 
 ### Editing the map geometry
+
+To edit the map mesh itself what *cartographer* does is acting as a middleman between your 3D modeling software of choice and the proprietary `map.txt` format used by the *Mount&Blade* game engine.
 
 ## Conclusion
 
