@@ -125,23 +125,39 @@ If you switch to the *Materials* tab in the *Properties* panel (the one with the
 
 ![carto_wiki_blender_mat_select_assign.png](https://bitbucket.org/repo/oLe686/images/522024780-carto_wiki_blender_mat_select_assign.png)
 
-To assign materials first select the triangles which you want to change by selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*).
+To assign materials first change the selection mode to faces by clicking in the ![carto_mini_face_select.png](https://bitbucket.org/repo/oLe686/images/814479676-carto_mini_face_select.png) icon. The choose the triangles which you want to change by selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*) tools. Now that the triangles are marked as selected click in a material of the list, in my case *deep_water*, to subsequently click on the *Assign* button. The coloring of those triangles should instantaneously change.
 
 ![carto_wiki_blender_sculpt_mode.png](https://bitbucket.org/repo/oLe686/images/1314410861-carto_wiki_blender_sculpt_mode.png)
 
+To alter the orography of our map we can take advantage of the powerful mesh sculpting tools coming with Blender. Switch from *Edit mode* to *Sculpt mode* in the *3D View* combobox we talked earlier.
+
 ![carto_wiki_blender_sculpting.png](https://bitbucket.org/repo/oLe686/images/190925125-carto_wiki_blender_sculpting.png)
+
+The is just a matter of choosing brush, radius and strength and start to sculpt. There's plenty of information around in the Internet if you want to learn more about this feature. The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
 
 ![carto_wiki_blender_export_obj.png](https://bitbucket.org/repo/oLe686/images/3456099494-carto_wiki_blender_export_obj.png)
 
+Once you are done changing materials and sculpting, export it by going to *File > Export > Wavefront (.obj)*.
+
 ![carto_wiki_blender_export_obj_select_options.png](https://bitbucket.org/repo/oLe686/images/3462787278-carto_wiki_blender_export_obj_select_options.png)
+
+Similarly to the import menu, we should pay attention to the export options, as they are vital to make the resulting mesh Mount&Blade compatible. Specially important is checking the *Selection Only*, *Triangulate Faces*, *Write Materials* and *Material Groups* boxes. We don't care about UVs or normals, but checking them is harmless.
 
 ![carto_wiki_blender_import_obj_name.png](https://bitbucket.org/repo/oLe686/images/1894833819-carto_wiki_blender_import_obj_name.png)
 
+So... set the name, and click on *Export*. Now we are ready to go back to *cartographer* and see the results of our exploits.
+
 ![carto_wiki_open.png](https://bitbucket.org/repo/oLe686/images/3411450110-carto_wiki_open.png)
+
+In *cartographer* press the *F7 key* to import our delightfully made `*.obj`. Select it in the dialog that pops up and press *Open*.
 
 ![carto_wiki_f_result.png](https://bitbucket.org/repo/oLe686/images/2084729835-carto_wiki_f_result.png)
 
+After a second of waiting we should be viewing our cataclysmic results on the renewed terrain.
+
 ![carto_wiki_g_output_log.png](https://bitbucket.org/repo/oLe686/images/2390421601-carto_wiki_g_output_log.png)
+
+If we are satisfied with our work we can save the `map.txt` file by pressing *F5*.
 
 ## Conclusion
 
