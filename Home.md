@@ -70,7 +70,9 @@ Still, has gained its fair share of tricks along the years and now is regarded a
 
 ### Moving parties and settlements
 
-To navigate through the world map you can use either the four directional **arrow keys** in your keyboard or the classical **WASD** combination frequently used in the FPS games of today. To rotate the camera around the current position, keep the **left mouse button** pressed while you drag the cursor inside the *cartographer* window. To move vertically use your **mouse wheel**.
+* **To navigate through the world map** you can either use the four directional *arrow keys* in your keyboard or the classical *WASD* combination frequently used in the FPS games of today.
+* **To rotate the camera** around the current position, keep the *left mouse button* pressed while you drag the cursor inside the *cartographer* window.
+* **To move vertically** use your *mouse wheel*, pretty intuitive, right?
 
 ### Editing the map geometry
 
