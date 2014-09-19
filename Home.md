@@ -56,7 +56,15 @@ To configure it just change the default local example folder...
 
 ```
 
-... and we are done. If your `module_info.py` output folder points to the right place cartographer will figure out where the actual mod is stored, and will find out `map.txt`, will open it and after some processing will display it to you. Well done!
+... save, and we are done. If your `module_info.py` output folder points to the right place cartographer will figure out where the actual mod is stored, and will find out `map.txt`, will open it and after some processing will display it to you. Well done!
+
+
+![carto_wiki_b.png](https://bitbucket.org/repo/oLe686/images/2570597143-carto_wiki_b.png)
+
+
+## Using the software
+
+Now that you
 
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
