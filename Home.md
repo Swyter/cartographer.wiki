@@ -99,7 +99,12 @@ If you have made a mistake you can press the *F10 key* to reload the `module_par
 
 To edit the map mesh itself what *cartographer* does is acting as a middleman between your 3D modeling software of choice and the proprietary `map.txt` format used by the *Mount&Blade* game engine.
 
-Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront OBJ* is the Rosetta stone of the 3D mesh formats, and can be opened by almost anything you can think of. Even if in this guide we are going to [use the free and open source *Blender 3D*](http://www.blender.org/), keep in mind that you can use anything else you want, from [*Wings3D*](http://www.wings3d.com/), to the [proprietary *Autodesk 3ds Max*](http://www.autodesk.com/products/3ds-max/overview) or [*Maya*](http://www.autodesk.com/products/maya/overview) with a similar outcome. It all depends on personal preference.
+Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront OBJ* is the Rosetta stone of the 3D mesh formats, and can be opened by almost anything you can think of. Even if in this guide we are going to [use the free and open source *Blender 3D*][blender], keep in mind that you can use anything else you want, from [*Wings3D*][wings], to the [proprietary *Autodesk 3ds Max*][max] or [*Maya*][maya] with a similar outcome. It all depends on personal preference.
+
+[blender]: http://www.blender.org/
+[wings]: http://www.wings3d.com/
+[max]: http://www.autodesk.com/products/3ds-max/overview
+[maya]: http://www.autodesk.com/products/maya/overview
 
 ![carto_wiki_save.png](https://bitbucket.org/repo/oLe686/images/1243511804-carto_wiki_save.png)
 
@@ -125,7 +130,9 @@ If you switch to the *Materials* tab in the *Properties* panel (the one with the
 
 ![carto_wiki_blender_mat_select_assign.png](https://bitbucket.org/repo/oLe686/images/522024780-carto_wiki_blender_mat_select_assign.png)
 
-To assign materials first change the selection mode to faces by clicking in the ![carto_mini_face_select.png](https://bitbucket.org/repo/oLe686/images/814479676-carto_mini_face_select.png) icon. Then choose the triangles which you want to change by [selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*) tools](http://wiki.blender.org/index.php/Doc:2.6/Manual/Modeling/Objects/Selecting). Now that the triangles are marked as selected click in a material of the list, in my case *deep_water*, to subsequently click on the *Assign* button. The coloring of those triangles should instantaneously change.
+To assign materials first change the selection mode to faces by clicking in the ![carto_mini_face_select.png](https://bitbucket.org/repo/oLe686/images/814479676-carto_mini_face_select.png) icon. Then choose the triangles which you want to change by [selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*) tools][selecting]. Now that the triangles are marked as selected click in a material of the list, in my case *deep_water*, to subsequently click on the *Assign* button. The coloring of those triangles should instantaneously change
+
+[selecting]: <http://wiki.blender.org/index.php/Doc%3A2.6/Manual/Modeling/Objects/Selecting>
 
 ![carto_wiki_blender_sculpt_mode.png](https://bitbucket.org/repo/oLe686/images/1314410861-carto_wiki_blender_sculpt_mode.png)
 
@@ -133,7 +140,9 @@ To alter the orography of our map we can take advantage of the powerful mesh scu
 
 ![carto_wiki_blender_sculpting.png](https://bitbucket.org/repo/oLe686/images/190925125-carto_wiki_blender_sculpting.png)
 
-The sculpting workflow is just a matter of choosing brush, radius and strength and start to sculpt. There's [plenty of information around in the Internet if you want to learn more about this feature](http://wiki.blender.org/index.php/Doc:2.6/Manual/Modeling/Meshes/Editing/Sculpt_Mode). The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
+The sculpting workflow is just a matter of choosing brush, radius and strength and start to sculpt. There's [plenty of information around in the Internet if you want to learn more about this feature][sculpting]. The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
+
+[sculpting]: <http://wiki.blender.org/index.php/Doc%3A2.6/Manual/Modeling/Meshes/Editing/Sculpt_Mode>
 
 ![carto_wiki_blender_export_obj.png](https://bitbucket.org/repo/oLe686/images/3456099494-carto_wiki_blender_export_obj.png)
 
