@@ -1,6 +1,6 @@
 # Mount&Blade Cartographer documentation
 
-Welcome to the online manual for *cartographer*, a strategic map and party editor for the *Mount&Blade* game series. It is mean to work as lean reference and quick start guide. Feedback and pull request with enhancements are appreciated.
+Welcome to the on-line manual for *cartographer*, a strategic map and party editor for the *Mount&Blade* game series. It is mean to work as lean reference and quick start guide. Feedback and pull request with enhancements are appreciated.
 
 ## Downloading and first steps
 
@@ -81,6 +81,7 @@ Let's try to move a party icon, first navigate until you get close to it, point 
 Now that this party is selected you can do two things with it, move it, and rotate it.
 
 **To rotate it**, just keep the *R key* pressed while you horizontally move the cursor. Release the key once you are done.
+
 ![carto_wiki_d.png](https://bitbucket.org/repo/oLe686/images/963313712-carto_wiki_d.png)
 
 **To move it** around the ground plane, just keep the *G key* pressed while pointing with your mouse to the place you want to move the party. Sometimes is easier to point your cursor beforehand and just briefly press *G* to move it in an instant.
@@ -90,7 +91,7 @@ Now that this party is selected you can do two things with it, move it, and rota
 
 Once we've finished just press the *F9 key* and your changes will be saved down to `module_parties.py`, ready to be compiled into a `parties.txt` file and experienced in-game.
 
-It's convenient to use some kind of versioning system like *Git*, *Mercurial* or *Subversion* to revert in case something goes awry. Or at least having some kind of backup before saving with *cartographer*, just because.
+It's convenient to use some kind of version control system like *Git*, *Mercurial* or *Subversion* to revert in case something goes awry. Or at least having some kind of backup before saving with *cartographer*, just because.
 
 If you have made a mistake you can press the *F10 key* to reload the `module_parties.py`, losing your unsaved changes. It can also be used to edit the text file directly and refresh *cartographer* to quickly visualize the latest changes without having to close and restart.
 
@@ -102,17 +103,29 @@ Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront
 
 ![carto_wiki_save.png](https://bitbucket.org/repo/oLe686/images/1243511804-carto_wiki_save.png)
 
-Once we've talked about the overall process... lets go into detail, open your already configured *cartographer* and once it has loaded press the *F8 key* to open the mesh export dialog. Save your exported map mesh with a descriptive name in a known location and open your 3D editor of choice, in my case, Blender.
+Once we've talked about the overall process... lets go into detail. Open your already configured *cartographer* and once it has loaded press the *F8 key* to open the mesh export dialog. Save your exported map mesh with a descriptive name in a known location and open your 3D editor of choice, in my case, Blender.
 
 ![carto_wiki_blender_import_obj.png](https://bitbucket.org/repo/oLe686/images/1986361201-carto_wiki_blender_import_obj.png)
 
+In Blender, open the mesh import dialog by choosing *File > Import > Wavefront (.obj)* in the main menu bar.
+
 ![carto_wiki_blender_import_obj_select.png](https://bitbucket.org/repo/oLe686/images/1488464815-carto_wiki_blender_import_obj_select.png)
+
+Navigate to the folder where you previously saved the `*.obj` you exported from *cartographer* and select it.
 
 ![carto_wiki_blender_import_obj_select_options.png](https://bitbucket.org/repo/oLe686/images/2659428565-carto_wiki_blender_import_obj_select_options.png)
 
+Before clicking in *Import*, take a look to the import options in the scrollable left side of the window, and make them match the screenshot above. You can save them as ready-to-use presets for the next time. Now you can import it.
+
 ![carto_wiki_blender_mat_select.png](https://bitbucket.org/repo/oLe686/images/3373598910-carto_wiki_blender_mat_select.png)
 
+The mesh will appear in the 3D View, if you select the mesh object in the *Outliner* (panel with the tree-like icon) and enter *Edit mode* (the combobox is in the lower part of the *3D View* panel) you will be able to edit its geometry and materials.
+
+If you switch to the *Materials* tab in the *Properties* panel (the one with the two horizontal white bars icon) you will see the 14 hardcoded materials which you can assign to the triangles of the map mesh. You cannot use or create other materials, this is a game limitation.
+
 ![carto_wiki_blender_mat_select_assign.png](https://bitbucket.org/repo/oLe686/images/522024780-carto_wiki_blender_mat_select_assign.png)
+
+To assign materials first select the triangles which you want to change by selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*).
 
 ![carto_wiki_blender_sculpt_mode.png](https://bitbucket.org/repo/oLe686/images/1314410861-carto_wiki_blender_sculpt_mode.png)
 
