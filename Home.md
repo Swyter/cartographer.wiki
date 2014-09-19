@@ -153,11 +153,11 @@ In *cartographer* press the *F7 key* to import our delightfully made `*.obj`. Se
 
 ![carto_wiki_f_result.png](https://bitbucket.org/repo/oLe686/images/2084729835-carto_wiki_f_result.png)
 
-After a second of waiting we should be viewing our cataclysmic results on the renewed terrain.
+After a second of waiting we should be viewing our cataclysmic results on the renewed terrain. Notice how the parties stay ground aligned.
 
 ![carto_wiki_g_output_log.png](https://bitbucket.org/repo/oLe686/images/2390421601-carto_wiki_g_output_log.png)
 
-If we are satisfied with our work we can save the `map.txt` file by pressing *F5*.
+If we are satisfied with our work we can save the `map.txt` file by pressing *F5*, and we are ready to open the game. Don't forget that the progress is always displayed in the text window, so pay attention if you are unsure if worked. It's pretty verbose.
 
 ## Conclusion
 
