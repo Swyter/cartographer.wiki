@@ -98,7 +98,13 @@ If you have made a mistake you can press the *F10 key* to reload the `module_par
 
 To edit the map mesh itself what *cartographer* does is acting as a middleman between your 3D modeling software of choice and the proprietary `map.txt` format used by the *Mount&Blade* game engine.
 
-Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront OBJ* is the Rosetta stone of the 3D mesh formats, and can be opened by almost anything you can think of. Even if in this guide we are going to [use the free and open source *Blender 3D*](http://www.blender.org/), keep in mind that you can use anything else you want, from [*Wings3D*](http://www.wings3d.com/), to the proprietary *Autodesk 3DS Max* or *Maya* with a similar outcome. It all depends on personal preference.
+Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront OBJ* is the Rosetta stone of the 3D mesh formats, and can be opened by almost anything you can think of. Even if in this guide we are going to [use the free and open source *Blender 3D*](http://www.blender.org/), keep in mind that you can use anything else you want, from [*Wings3D*](http://www.wings3d.com/), to the [proprietary *Autodesk 3ds Max*](http://www.autodesk.com/products/3ds-max/overview) or [*Maya*](http://www.autodesk.com/products/maya/overview) with a similar outcome. It all depends on personal preference.
+
+![carto_wiki_save.png](https://bitbucket.org/repo/oLe686/images/1243511804-carto_wiki_save.png)
+
+Once we've talked about the overall process... lets go into detail, open your already configured *cartographer* and once it has loaded press the *F8 key* to open the mesh export dialog. Save your exported map mesh with a descriptive name in a known location and open your 3D editor of choice, in my case, Blender.
+
+
 
 ## Conclusion
 
