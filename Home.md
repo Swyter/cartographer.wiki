@@ -128,6 +128,8 @@ Once we've talked about the overall process... lets go into detail, open your al
 
 ![carto_wiki_f_result.png](https://bitbucket.org/repo/oLe686/images/2084729835-carto_wiki_f_result.png)
 
+![carto_wiki_g_output_log.png](https://bitbucket.org/repo/oLe686/images/2390421601-carto_wiki_g_output_log.png)
+
 ## Conclusion
 
 If you don't quite get some of the functionalities, or have a killer feature/suggestion/bug report, don't be shy [and head to the official thread](http://forums.taleworlds.com/index.php?topic=183658) in the *Tools* section of the *Forge* at the official *Taleworlds forums*, and Swyter will swiftly respond to your demands.
