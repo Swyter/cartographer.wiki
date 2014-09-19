@@ -70,7 +70,7 @@ Still, has gained its fair share of tricks along the years and now is regarded a
 
 ### Moving parties and settlements
 
-
+To navigate through the world map you can use either the four directional **arrow keys** in your keyboard or the classical **WASD** combination frequently used in the FPS games of today. To rotate the camera around the current position, keep the **left mouse button** pressed while you drag the cursor inside the *cartographer* window. To move vertically use your **mouse wheel**.
 
 ### Editing the map geometry
 
@@ -78,6 +78,6 @@ Still, has gained its fair share of tricks along the years and now is regarded a
 
 If you don't quite get some of the functionalities, or have a killer feature/suggestion/bug report, don't be shy [and head to the official thread](http://forums.taleworlds.com/index.php?topic=183658) in the *Tools* section of the *Forge* at the official *Taleworlds forums*, and Swyter will swiftly respond to your demands.
 
-There's plenty of knowledge and little tricks in there since its inception in early 2012, so if you take a look to the previous pages there's a lot of questions which have been asked already. Try to search first to avoid redundancies, sometimes it gets a bit tiring to reply to the same question over and over. Hope you understand!
+There's plenty of knowledge and little tricks in there since its inception in early 2012, so if you take a look to the previous pages there's a lot of questions which have been answered already. Try to search first to avoid redundancies, sometimes it gets a bit tiring to reply to the same question over and over. Hope you understand!
 
 Have fun!
