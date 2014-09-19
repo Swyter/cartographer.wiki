@@ -1,6 +1,6 @@
 # Mount&Blade Cartographer documentation
 
-Welcome to the on-line manual for *cartographer*, a strategic map and party editor for the *Mount&Blade* game series. It is mean to work as lean reference and quick start guide. Feedback and pull request with enhancements are appreciated.
+Welcome to the on-line manual for *cartographer*, a strategic map and party editor for the *Mount&Blade* game series. It is mean to work as lean reference and quick start guide. Feedback and pull requests with enhancements are appreciated.
 
 ## Downloading and first steps
 
@@ -34,9 +34,11 @@ cartographer.conf =
 
 The important key here is pointing `msysparties` to your own `module_parties.py`.
 
-Where do I specify my actual module folder, and the `map.txt`  or `parties.txt`  files? You say. Well, the main difference between *Thorgrim's Map Editor* and this is that *cartographer* is meant to work directly with the *module system*, that is, the source `*.py` files, instead of the compiled `*.txt` files. And from the source files it can automatically figure out the rest.
+Where do I specify my actual module folder, and the `map.txt` or `parties.txt`  files, Swyter-senpai? You say, starry-eyed.
 
-Once we've cleared up possible misunderstandings well proceed to navigate to our *module system* folder to later copy the path from the file browser. I'm my case `R:\Juegos\swconquest\modules\tld-svn\ModuleSystem` is where my `module_parties.py` is located.
+Well, the main difference between *Thorgrim's Map Editor* and this is that *cartographer* is meant to work directly with the *module system*, that is, the source `*.py` files, instead of the compiled `*.txt` files. And from the source files it can automatically figure out the rest.
+
+Once we've cleared up possible misunderstandings we will proceed to navigate to our *module system* folder to later copy the path from the file browser. I'm my case `R:\Juegos\swconquest\modules\tld-svn\ModuleSystem` is where my `module_parties.py` is located.
 
 To configure it just change the default local example folder...
 
@@ -66,7 +68,7 @@ To configure it just change the default local example folder...
 
 Now that you know how to use it with your own mod, lets move to the actual functional part. *cartographer* was originally created as a personal tool to move parties in a precise and visual way, at a time where this was simply not possible due to the lack of decent alternatives.
 
-Still, has gained its fair share of tricks along the years and now is regarded as a solid map editor, too. Even if the editing part is delegated to actual 3D modeling suites, where the spectrum of tools and operators is richer than anything that can be ever added to *cartographer* itself. With the vast amount of accessible, free and open source professional quality 3D software today its just the only sane thing to do. Instead of constraining the modder to a few, limited, bug-ridden options.
+Still, has gained its fair share of tricks along the years and now is regarded as a solid map editor, too. Even if the editing part is delegated to actual 3D modeling suites, where the spectrum of tools and operators is richer than anything that can be ever added to *cartographer* itself. With the vast amount of accessible, free and open source professional quality 3D software available today its just the only sane thing to do. Instead of constraining the modder to a few, limited, bug-ridden options.
 
 ### Moving parties and settlements
 
@@ -78,20 +80,25 @@ Let's try to move a party icon, first navigate until you get close to it, point 
 
 ![carto_wiki_c.png](https://bitbucket.org/repo/oLe686/images/4104101032-carto_wiki_c.png)
 
-Now that this party is selected you can do two things with it, move it, and rotate it.
+Now that this party is selected you can do two things with it; move and rotate.
 
 **To rotate it**, just keep the *R key* pressed while you horizontally move the cursor. Release the key once you are done.
 
 ![carto_wiki_d.png](https://bitbucket.org/repo/oLe686/images/963313712-carto_wiki_d.png)
 
-**To move it** around the ground plane, just keep the *G key* pressed while pointing with your mouse to the place you want to move the party. Sometimes is easier to point your cursor beforehand and just briefly press *G* to move it in an instant.
+**To move it** around the ground plane, just keep the *G key* pressed while pointing with your mouse to the place you want to move the party. Sometimes is easier to point your cursor, targeting beforehand, and just briefly press *G* to move it in an instant.
 
 ![carto_wiki_e.png](https://bitbucket.org/repo/oLe686/images/2776939456-carto_wiki_e.png)
 
 
 Once we've finished just press the *F9 key* and your changes will be saved down to `module_parties.py`, ready to be compiled into a `parties.txt` file and experienced in-game.
 
-It's convenient to use some kind of version control system like *Git*, *Mercurial* or *Subversion* to revert in case something goes awry. Or at least having some kind of backup before saving with *cartographer*, just because.
+It's convenient to use some kind of [version control system][vcs] like [*Git*][git], [*Mercurial*][hg] or [*Subversion*][svn] to revert in case something goes awry. Or at least having some kind of backup before saving with *cartographer*, just because.
+
+[vcs]: https://en.wikipedia.org/wiki/Comparison_of_revision_control_software
+[git]: http://git-scm.com/
+[hg]: http://mercurial.selenic.com/
+[svn]: https://subversion.apache.org/
 
 If you have made a mistake you can press the *F10 key* to reload the `module_parties.py`, losing your unsaved changes. It can also be used to edit the text file directly and refresh *cartographer* to quickly visualize the latest changes without having to close and restart.
 
@@ -108,7 +115,7 @@ Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront
 
 ![carto_wiki_save.png](https://bitbucket.org/repo/oLe686/images/1243511804-carto_wiki_save.png)
 
-Once we've talked about the overall process... lets go into detail. Open your already configured *cartographer* and once it has loaded press the *F8 key* to open the mesh export dialog. Save your exported map mesh with a descriptive name in a known location and open your 3D editor of choice, in my case, Blender.
+Now that we've talked about the overall process... lets go into detail. Open your already configured *cartographer* and once it has loaded press the *F8 key* to open the mesh export dialog. Save your exported map mesh with a descriptive name in a known location and open your 3D editor of choice, in my case, Blender.
 
 ![carto_wiki_blender_import_obj.png](https://bitbucket.org/repo/oLe686/images/1986361201-carto_wiki_blender_import_obj.png)
 
@@ -150,7 +157,7 @@ Once you are done changing materials and sculpting, export it by going to *File 
 
 ![carto_wiki_blender_export_obj_select_options.png](https://bitbucket.org/repo/oLe686/images/3462787278-carto_wiki_blender_export_obj_select_options.png)
 
-Similarly to the import menu, we should pay attention to the export options, as they are vital to make the resulting mesh Mount&Blade compatible. Specially important is checking the *Selection Only*, *Triangulate Faces*, *Write Materials* and *Material Groups* boxes. We don't care about UVs or normals, but checking them is harmless.
+Similarly to the import menu, we should pay attention to the export options, as they are vital to make the resulting mesh *Mount&Blade* compatible. Specially important is checking the *Selection Only*, *Triangulate Faces*, *Write Materials* and *Material Groups* boxes. We don't care about UVs or normals, but checking them is harmless.
 
 ![carto_wiki_blender_import_obj_name.png](https://bitbucket.org/repo/oLe686/images/1894833819-carto_wiki_blender_import_obj_name.png)
 
