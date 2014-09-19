@@ -98,6 +98,8 @@ If you have made a mistake you can press the *F10 key* to reload the `module_par
 
 To edit the map mesh itself what *cartographer* does is acting as a middleman between your 3D modeling software of choice and the proprietary `map.txt` format used by the *Mount&Blade* game engine.
 
+Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront OBJ* is the Rosetta stone of the 3D mesh formats, and can be opened by almost anything you can think of. Even if in this guide we are going to [use the free and open source *Blender 3D*](http://www.blender.org/), keep in mind that you can use anything else you want, from [*Wings3D*](http://www.wings3d.com/), to the proprietary *Autodesk 3DS Max* or *Maya* with a similar outcome. It all depends on personal preference.
+
 ## Conclusion
 
 If you don't quite get some of the functionalities, or have a killer feature/suggestion/bug report, don't be shy [and head to the official thread](http://forums.taleworlds.com/index.php?topic=183658) in the *Tools* section of the *Forge* at the official *Taleworlds forums*, and Swyter will swiftly respond to your demands.
