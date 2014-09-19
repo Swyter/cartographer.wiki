@@ -83,11 +83,12 @@ Now that this party is selected you can do two things with it, move it, and rota
 **To rotate it**, just keep the *R key* pressed while you horizontally move the cursor. Release the key once you are done.
 ![carto_wiki_d.png](https://bitbucket.org/repo/oLe686/images/963313712-carto_wiki_d.png)
 
-**To move it** around the ground plane, just keep the *G key* pressed while pointing with your mouse to the place you want to move the party. Sometimes is easier to point your cursor beforehand and just briefly press G to move it in an instant.
+**To move it** around the ground plane, just keep the *G key* pressed while pointing with your mouse to the place you want to move the party. Sometimes is easier to point your cursor beforehand and just briefly press *G* to move it in an instant.
+
 ![carto_wiki_e.png](https://bitbucket.org/repo/oLe686/images/2776939456-carto_wiki_e.png)
 
 
-After we've finished our changes just press the *F9 key* and your changes will be saved down to `module_parties.py`, ready to be compiled and experienced in-game.
+Once we've finished just press the *F9 key* and your changes will be saved down to `module_parties.py`, ready to be compiled into a `parties.txt` file and experienced in-game.
 
 ### Editing the map geometry
 
