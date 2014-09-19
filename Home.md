@@ -90,6 +90,8 @@ Now that this party is selected you can do two things with it, move it, and rota
 
 Once we've finished just press the *F9 key* and your changes will be saved down to `module_parties.py`, ready to be compiled into a `parties.txt` file and experienced in-game.
 
+If you have made a mistake you can press the *F10 key* to reload the `module_parties.py`, losing your changes. It can also be used to edit the text file directly and refresh *cartographer* to quickly visualize the latest changes without having to close and restart.
+
 ### Editing the map geometry
 
 ## Conclusion
