@@ -74,6 +74,12 @@ Still, has gained its fair share of tricks along the years and now is regarded a
 * **To rotate the camera** around the current position, keep the *left mouse button* pressed while you drag the cursor inside the *cartographer* window.
 * **To move vertically** use your *mouse wheel*, pretty intuitive, right?
 
+Let's try to move a party icon, first navigate until you get close to it, point your cursor inside of the white sphere and click with your *right mouse button* to select it. It will change color, showing an orange-ish hue and a red rotation marker over it signaling the direction it is currently pointing to.
+
+![carto_wiki_c.png](https://bitbucket.org/repo/oLe686/images/4104101032-carto_wiki_c.png)
+
+Now that this party is selected you can do two things with it, move it, and rotate it.
+
 ### Editing the map geometry
 
 ## Conclusion
