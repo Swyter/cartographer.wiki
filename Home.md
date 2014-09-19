@@ -104,7 +104,29 @@ Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront
 
 Once we've talked about the overall process... lets go into detail, open your already configured *cartographer* and once it has loaded press the *F8 key* to open the mesh export dialog. Save your exported map mesh with a descriptive name in a known location and open your 3D editor of choice, in my case, Blender.
 
+![carto_wiki_blender_import_obj.png](https://bitbucket.org/repo/oLe686/images/1986361201-carto_wiki_blender_import_obj.png)
 
+![carto_wiki_blender_import_obj_select.png](https://bitbucket.org/repo/oLe686/images/1488464815-carto_wiki_blender_import_obj_select.png)
+
+![carto_wiki_blender_import_obj_select_options.png](https://bitbucket.org/repo/oLe686/images/2659428565-carto_wiki_blender_import_obj_select_options.png)
+
+![carto_wiki_blender_mat_select.png](https://bitbucket.org/repo/oLe686/images/3373598910-carto_wiki_blender_mat_select.png)
+
+![carto_wiki_blender_mat_select_assign.png](https://bitbucket.org/repo/oLe686/images/522024780-carto_wiki_blender_mat_select_assign.png)
+
+![carto_wiki_blender_sculpt_mode.png](https://bitbucket.org/repo/oLe686/images/1314410861-carto_wiki_blender_sculpt_mode.png)
+
+![carto_wiki_blender_sculpting.png](https://bitbucket.org/repo/oLe686/images/190925125-carto_wiki_blender_sculpting.png)
+
+![carto_wiki_blender_export_obj.png](https://bitbucket.org/repo/oLe686/images/3456099494-carto_wiki_blender_export_obj.png)
+
+![carto_wiki_blender_export_obj_select_options.png](https://bitbucket.org/repo/oLe686/images/3462787278-carto_wiki_blender_export_obj_select_options.png)
+
+![carto_wiki_blender_import_obj_name.png](https://bitbucket.org/repo/oLe686/images/1894833819-carto_wiki_blender_import_obj_name.png)
+
+![carto_wiki_open.png](https://bitbucket.org/repo/oLe686/images/3411450110-carto_wiki_open.png)
+
+![carto_wiki_f_result.png](https://bitbucket.org/repo/oLe686/images/2084729835-carto_wiki_f_result.png)
 
 ## Conclusion
 
