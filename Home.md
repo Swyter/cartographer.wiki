@@ -64,9 +64,13 @@ To configure it just change the default local example folder...
 
 ## Using the software
 
-Now that you know
+Now that you know how to use it with your own mod, lets move to the actual functional part. *cartographer* was originally created as a personal tool to move parties in a precise and visual way, at a time where this was simply not possible due to the lack of decent alternatives.
+
+Still, has gained its fair share of tricks along the years and now is regarded as a solid map editor, too. Even if the editing part is delegated to actual 3D modeling suites, where the spectrum of tools and operators is richer than anything that can be ever added to *cartographer* itself. With the vast amount of accessible, free and open source professional quality 3D software today its just the only sane thing to do. Instead of constraining the modder to a few, limited, bug-ridden options.
 
 ### Moving parties and settlements
+
+
 
 ### Editing the map geometry
 
