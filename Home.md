@@ -1,14 +1,14 @@
 # Mount&Blade Cartographer documentation
 
-Welcome to the on-line manual for *cartographer*, a strategic map and party editor for the *Mount&Blade* game series. It is mean to work as lean reference and quick start guide. Feedback and pull requests with enhancements are appreciated.
+Welcome to the on-line manual for *cartographer*, a strategic map and party editor for the *Mount&Blade* game series. It is mean to work as a lean reference and quick start guide. Feedback and pull requests with enhancements are appreciated.
 
 ## Downloading and first steps
 
-Get the [latest version of the tool at this page](./../downloads). Download the most recent *zip* and extract it wherever you want, it doesn't require any kind of installing or prerequisites.
+Get the [latest version of the tool at this page](./../downloads). Download the most recent *zip* and extract it wherever you want, it doesn't require any kind of installing or other prerequisites.
 
 ![carto_wiki_startup.png](https://bitbucket.org/repo/oLe686/images/2677256590-carto_wiki_startup.png)
 
-To start the software, double-click in `cartographer.cmd`, a command-line window will appear spitting the inner workings of the program, and from it the proper 3D editor window will spawn. The first time you start it without configuring it will use the example assets included in the package. To use it with your own mod you will have to point it to your own module system instead.
+To start the software, double-click on `cartographer.cmd`, a command-line window will appear spitting the inner workings of the program, and from it the proper 3D editor window will spawn. The first time you start it without configuring it will use the example assets included in the package. To use it with your own mod you will have to point it to your own module system instead.
 
 ![carto_wiki_a.png](https://bitbucket.org/repo/oLe686/images/4149295533-carto_wiki_a.png)
 
@@ -34,7 +34,8 @@ cartographer.conf =
 
 The important key here is pointing `msysparties` to your own `module_parties.py`.
 
-Where do I specify my actual module folder, and the `map.txt` or `parties.txt`  files, Swyter-senpai? You say, starry-eyed.
+Where do I specify my actual module folder, and the `map.txt` or `parties.txt` files, Swyter? You say, starry-eyed.
+
 
 Well, the main difference between *Thorgrim's Map Editor* and this is that *cartographer* is meant to work directly with the *module system*, that is, the source `*.py` files, instead of the compiled `*.txt` files. And from the source files it can automatically figure out the rest.
 
