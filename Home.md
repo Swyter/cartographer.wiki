@@ -6,11 +6,11 @@ Welcome to the on-line manual for *cartographer*, a strategic map and party edit
 
 Get the [latest version of the tool at this page](./../downloads). Download the most recent *zip* and extract it wherever you want, it doesn't require any kind of installing or other prerequisites.
 
-![carto_wiki_startup.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/2677256590-carto_wiki_startup.png)
+![carto_wiki_startup.png](https://github.com/Swyter/cartographer/assets/690187/ab4dac1f-1a80-4836-9409-57e25d52137a)
 
 To start the software, double-click on `cartographer.cmd`, a command-line window will appear spitting the inner workings of the program, and from it the proper 3D editor window will spawn. The first time you start it without configuring it will use the example assets included in the package. To use it with your own mod you will have to point it to your own module system instead.
 
-![carto_wiki_a.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/4149295533-carto_wiki_a.png)
+![carto_wiki_a.png](https://github.com/Swyter/cartographer/assets/690187/780629d8-9678-4b62-a0a8-84e0b4e540c2)
 
 ## Configuring the software
 
@@ -58,8 +58,7 @@ To configure it just change the default local example folder...
 ... save, and we are done. If your `module_info.py` output folder points to the right place *cartographer* will figure out where the actual mod is stored, and will find out `map.txt`, will open it and after some processing will display it to you. Well done!
 
 
-![carto_wiki_b.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/2570597143-carto_wiki_b.png)
-
+![carto_wiki_b.png](https://github.com/Swyter/cartographer/assets/690187/b5ea5afa-20d3-4d07-bdfe-bbd27d2aea4f)
 
 ## Using the software
 
@@ -75,18 +74,17 @@ Still, has gained its fair share of tricks along the years and now is regarded a
 
 Let's try to move a party icon, first navigate until you get close to it, point your cursor inside of the white sphere and click with your *right mouse button* to select it. It will change color, showing an orange-ish hue and a red rotation marker over it signaling the direction it is currently pointing to.
 
-![carto_wiki_c.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/4104101032-carto_wiki_c.png)
+![carto_wiki_c.png](https://github.com/Swyter/cartographer/assets/690187/9831de5a-cee8-4860-9d19-0086e5320762)
 
 Now that this party is selected you can do two things with it; move and rotate.
 
 **To rotate it**, just keep the *R key* pressed while you horizontally move the cursor. Release the key once you are done.
 
-![carto_wiki_d.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/963313712-carto_wiki_d.png)
+![carto_wiki_d.png](https://github.com/Swyter/cartographer/assets/690187/ddcb4bfc-14e0-4277-b4aa-80c829fb1d41)
 
 **To move it** around the ground plane, just keep the *G key* pressed while pointing with your mouse to the place you want to move the party. Sometimes is easier to point your cursor, targeting beforehand, and just briefly press *G* to move it in an instant.
 
-![carto_wiki_e.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/2776939456-carto_wiki_e.png)
-
+![carto_wiki_e.png](https://github.com/Swyter/cartographer/assets/690187/d8928c09-01d4-4bb8-9c9f-dc86d223f206)
 
 Once we've finished just press the *F9 key* and your changes will be saved down to `module_parties.py`, ready to be compiled into a `parties.txt` file and experienced in-game.
 
@@ -110,65 +108,67 @@ Particularly, it exports an `*.obj` file with its respective `*.mtl`. *Wavefront
 [max]: http://www.autodesk.com/products/3ds-max/overview
 [maya]: http://www.autodesk.com/products/maya/overview
 
-![carto_wiki_save.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/1243511804-carto_wiki_save.png)
+![carto_wiki_save.png](https://github.com/Swyter/cartographer/assets/690187/202a9664-997e-4f2a-9eae-ed6e2520648a)
 
 Now that we've talked about the overall process... lets go into detail. Open your already configured *cartographer* and once it has loaded press the *F8 key* to open the mesh export dialog. Save your exported map mesh with a descriptive name in a known location and open your 3D editor of choice, in my case, Blender.
 
-![carto_wiki_blender_import_obj.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/1986361201-carto_wiki_blender_import_obj.png)
+![carto_wiki_blender_import_obj.png](https://github.com/Swyter/cartographer/assets/690187/40d23232-b876-4ad3-8c28-d8753166af42)
 
 In Blender, open the mesh import dialog by choosing *File > Import > Wavefront (.obj)* in the main menu bar.
 
-![carto_wiki_blender_import_obj_select.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/1488464815-carto_wiki_blender_import_obj_select.png)
+![carto_wiki_blender_import_obj_select.png](https://github.com/Swyter/cartographer/assets/690187/f245f186-3954-4444-b3b3-d6d19383be4c)
 
 Navigate to the folder where you previously saved the `*.obj` you exported from *cartographer* and select it.
 
-![carto_wiki_blender_import_obj_select_options.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/2659428565-carto_wiki_blender_import_obj_select_options.png)
+![carto_wiki_blender_import_obj_select_options.png](https://github.com/Swyter/cartographer/assets/690187/f53a6f66-dabb-4070-8230-23889ae7d680)
 
 Before clicking in *Import*, take a look to the import options in the scrollable left side of the window, and make them match the screenshot above. You can save them as ready-to-use presets for the next time. Now you can import it.
 
-![carto_wiki_blender_mat_select.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/3373598910-carto_wiki_blender_mat_select.png)
+![carto_wiki_blender_mat_select.png](https://github.com/Swyter/cartographer/assets/690187/1c84fb73-c999-4efa-9193-9e3b08bddb73)
 
 The mesh will appear in the 3D View, if you select the mesh object in the *Outliner* (panel with the tree-like icon) and enter *Edit mode* (the combobox is in the lower part of the *3D View* panel) you will be able to edit its geometry and materials.
 
 If you switch to the *Materials* tab in the *Properties* panel (the one with the two horizontal white bars icon) you will see the 14 hardcoded materials which you can assign to the triangles of the map mesh. You cannot use or create other materials, this is a game limitation.
 
-![carto_wiki_blender_mat_select_assign.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/522024780-carto_wiki_blender_mat_select_assign.png)
+![carto_wiki_blender_mat_select_assign.png](https://github.com/Swyter/cartographer/assets/690187/adaadaf8-0c17-4388-ac05-4531f44e7d89)
 
-To assign materials first change the selection mode to faces by clicking in the ![carto_mini_face_select.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/814479676-carto_mini_face_select.png) icon. Then choose the triangles which you want to change by [selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*) tools][selecting]. Now that the triangles are marked as selected click in a material of the list, in my case *deep_water*, to subsequently click on the *Assign* button. The coloring of those triangles should instantaneously change
+To assign materials first change the selection mode to faces by clicking in the ![carto_mini_face_select.png](https://github.com/Swyter/cartographer/assets/690187/795cc2e4-4f65-4432-be99-7aeaeed884a2)
+ icon. Then choose the triangles which you want to change by [selecting them individually or using the *Circle Select* (*C key*) or *Box select* (*B key*) tools][selecting]. Now that the triangles are marked as selected click in a material of the list, in my case *deep_water*, to subsequently click on the *Assign* button. The coloring of those triangles should instantaneously change
 
 [selecting]: <http://wiki.blender.org/index.php/Doc%3A2.6/Manual/Modeling/Objects/Selecting>
 
-![carto_wiki_blender_sculpt_mode.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/1314410861-carto_wiki_blender_sculpt_mode.png)
+![carto_wiki_blender_sculpt_mode.png](https://github.com/Swyter/cartographer/assets/690187/36f7df69-7cde-481f-807a-b37af30d0c4b)
+
 
 To alter the orography of our map we can take advantage of the powerful mesh sculpting tools coming with Blender. Switch from *Edit mode* to *Sculpt mode* in the *3D View* combobox we talked earlier.
 
-![carto_wiki_blender_sculpting.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/190925125-carto_wiki_blender_sculpting.png)
+![carto_wiki_blender_sculpting.png](https://github.com/Swyter/cartographer/assets/690187/47201af2-5f9b-4bb5-89e2-c5a6745864c7)
 
 The sculpting workflow is just a matter of choosing brush, radius and strength and start to sculpt. There's [plenty of information around on the Internet if you want to learn more about this feature][sculpting]. The basics are moving the cursor with the *left mouse button* pressed, and holding *Ctrl* to invert the brush shape.
 
 [sculpting]: <http://wiki.blender.org/index.php/Doc%3A2.6/Manual/Modeling/Meshes/Editing/Sculpt_Mode>
 
-![carto_wiki_blender_export_obj.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/3456099494-carto_wiki_blender_export_obj.png)
+![carto_wiki_blender_export_obj.png](https://github.com/Swyter/cartographer/assets/690187/5691b3ee-83c1-4774-a4d8-7103ed4626b9)
 
 Once you are done changing materials and sculpting, switch to *Object Mode*, ensuring you are only selecting the map mesh, and export it by going to *File > Export > Wavefront (.obj)*.
 
-![carto_wiki_blender_export_obj_select_options.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/3462787278-carto_wiki_blender_export_obj_select_options.png)
+![carto_wiki_blender_export_obj_select_options.png](https://github.com/Swyter/cartographer/assets/690187/b3dcf53b-bdea-480e-81ba-106fb3b15943)
 
 Similarly to the import menu, we should pay attention to the export options, as they are vital to make the resulting mesh *Mount&Blade* compatible. Specially important is checking the *Selection Only*, *Triangulate Faces*, *Write Materials* and *Material Groups* boxes. We don't care about UVs or normals, but checking them is harmless.
 
-![carto_wiki_blender_import_obj_name.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/1894833819-carto_wiki_blender_import_obj_name.png)
+![carto_wiki_blender_import_obj_name.png](https://github.com/Swyter/cartographer/assets/690187/bb7a9967-c80d-40c5-bb22-820046082a71)
 
 So... set the name, and click on *Export*. Now we are ready to go back to *cartographer* and see the results of our exploits.
 
-![carto_wiki_open.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/3411450110-carto_wiki_open.png)
+![carto_wiki_open.png](https://github.com/Swyter/cartographer/assets/690187/462f305a-b935-4952-bde4-3697c8430227)
 
 In *cartographer* press the *F7 key* to import our delightfully made `*.obj`. Select it in the dialog that pops up and press *Open*.
 
-![carto_wiki_f_result.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/2084729835-carto_wiki_f_result.png)
+![carto_wiki_f_result.png](https://github.com/Swyter/cartographer/assets/690187/3a2363f7-17ce-4ef2-8584-3d9f1620e0c7)
 
 After a second of waiting we should be viewing our cataclysmic results on the renewed terrain. Notice how the parties stay ground aligned.
 
-![carto_wiki_g_output_log.png](http://web.archive.org/web/20190727184608im_/https://bitbucket.org/repo/oLe686/images/2390421601-carto_wiki_g_output_log.png)
+![carto_wiki_g_output_log.png](https://github.com/Swyter/cartographer/assets/690187/02907db4-34d7-411b-ad6b-8caa2ddba8ec)
 
 If we are satisfied with our work we can overwrite the `map.txt` file by pressing *F5*. Don't forget that the progress is always displayed in the text window, so pay attention if you are unsure if worked. It's pretty verbose.
 
