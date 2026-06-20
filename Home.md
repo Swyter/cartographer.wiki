@@ -4,7 +4,7 @@ Welcome to the on-line manual for *cartographer*, a strategic map and party edit
 
 ## Downloading and first steps
 
-Get the [latest version of the tool at this page](./../downloads). Download the most recent *zip* and extract it wherever you want, it doesn't require any kind of installing or other prerequisites.
+Get the [latest version of the tool at this page](./../releases). Download the most recent *zip* and extract it wherever you want, it doesn't require any kind of installing or other prerequisites.
 
 ![carto_wiki_startup.png](https://github.com/Swyter/cartographer/assets/690187/ab4dac1f-1a80-4836-9409-57e25d52137a)
 
