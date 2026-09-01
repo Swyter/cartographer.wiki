@@ -122,13 +122,15 @@ Navigate to the folder where you previously saved the `*.obj` you exported from 
 
 ![carto_wiki_blender_import_obj_select_options.png](https://github.com/Swyter/cartographer/assets/690187/f53a6f66-dabb-4070-8230-23889ae7d680)
 
-Before clicking in *Import*, take a look to the import options in the scrollable left side of the window, and make them match the screenshot above. You can save them as ready-to-use presets for the next time. Now you can import it.
+Before clicking in *Import*, take a look to the import options in the scrollable left side of the window, and make them match the screenshot above. The important part is *to not split by material* and to *keep vertex order*. You can save them as ready-to-use presets for the next time. Now you can import it.
 
 ![carto_wiki_blender_mat_select.png](https://github.com/Swyter/cartographer/assets/690187/1c84fb73-c999-4efa-9193-9e3b08bddb73)
 
 The mesh will appear in the 3D View, if you select the mesh object in the *Outliner* (panel with the tree-like icon) and enter *Edit mode* (the combobox is in the lower part of the *3D View* panel) you will be able to edit its geometry and materials.
 
 If you switch to the *Materials* tab in the *Properties* panel (the one with the two horizontal white bars icon) you will see the 14 hardcoded materials which you can assign to the triangles of the map mesh. You cannot use or create other materials, this is a game limitation.
+> [!IMPORTANT]
+> Make sure the imported material names don't get renamed on import and have any weird prefixes or suffixes, like `mynative_plain_32` instead of just `plain`, they need to be named *exactly* like that to export and work in cartographer, it's the only important thing that matters. So, if they are wrong, rename them back. Keep in mind that the Blender material properties are only for reference. Warband's `map.txt` can only tag each triangle by a single hardcoded material name, so UV maps and any applied textures you add will be discarded. The game will automatically blend between material certain borders as it sees fit, and regenerates map normals and tiling UV coordinates on the spot each time a game is started.
 
 ![carto_wiki_blender_mat_select_assign.png](https://github.com/Swyter/cartographer/assets/690187/adaadaf8-0c17-4388-ac05-4531f44e7d89)
 
